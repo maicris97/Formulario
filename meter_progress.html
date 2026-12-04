@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meter e Progress</title>
+</head>
+<body>
+    <h1>Meter</h1>
+    <label for="combustivel"> Nível de combustível: </label>
+    <meter id="combustivel" min="0" max="100" low="30" high="90" value="50" optimum="95"></meter> <!-- O elemento meter é usado para representar uma medição escalar dentro de um intervalo conhecido, ou uma fração de um valor. -->
+
+    <h1>Progress</h1>
+    <label> Porcentagem da tarefa:
+    <progress  max="100" value="10"> 10% </progress> <!-- O elemento progress é usado para representar o progresso de uma tarefa em andamento. Ele é geralmente usado para mostrar o progresso de uma operação, como o download de um arquivo ou a conclusão de uma tarefa. -->
+    <!-- fallback: é o texto exibido em navegadores que não suportam o elemento progress -->
+    </label>
+
+    <form oninput="result.value=a.value * b.value">
+        <input type="number" name="a" id="a"> X
+        <input type="number" name="b" id="b"> =
+        <output name="result" for="a b">20</output> <!-- O elemento output é usado para representar o resultado de um cálculo ou ação do usuário. Ele é geralmente usado em conjunto com elementos de formulário, como input e button, para exibir o resultado de uma operação. -->
+    </form>
+</body>
+</html>
